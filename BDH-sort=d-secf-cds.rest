@@ -1,0 +1,72 @@
+VICTOR LI : How to use BDH extract data in a descending order
+23:08:12 BLOOMBERG HELP DESK : To change the order of the data output by a BDH formula, use the optional parameter "sort=a" for ascending or "sort=d" for descending. 
+
+For example, this formula downloads Vodafone's price from 06/15/19-08/15/19 in descending order:
+=BDH("VOD LN Equity", "PX_LAST", "06/15/19", "08/15/19", "sort=d")
+
+This formula sorts the data from the most recent data to the earliest data.
+
+Note: When no sort parameter is specified, BDH formulas display the output in ascending order.
+
+See a full list of optional parameters for BDH formulas on the DAPI Help Page: {LPHP DAPI:0:1 2754268 <GO>}.
+23:09:15 BLOOMBERG HELP DESK : Was the above able to answer your inquiry?
+23:09:24 VICTOR LI : I'd like to speak with a rep
+23:09:25 BLOOMBERG HELP DESK : A specialist will assist you soon.
+23:09:39 BLOOMBERG HELP DESK : Hello, welcome to the Bloomberg Helpdesk, my name is Timothy Byrne and I will be assisting you today.
+23:09:46 BLOOMBERG HELP DESK : Could I see the current BDH formula you are using?
+23:10:27 VICTOR LI : I want to exact all SRI Lanka sovereign CDS in USD
+23:13:31 BLOOMBERG HELP DESK : Checking for you
+23:14:50 VICTOR LI : I can use the BDH formula extract one ticker
+23:15:01 VICTOR LI : I would like to see all related tickers
+23:16:25 BLOOMBERG HELP DESK : You can find a list of Sri lanka CDS from SECF <GO> >> Under category select fixed income >> Select the CDS tab >> Under reference name you can put "SRI LANKA" to find a list of CDS tickers from there you can use
+23:19:05 VICTOR LI : I follow your instruction
+23:19:32 VICTOR LI : It did not give any output after I input  Sri Lanka under Reference Name
+23:19:50 BLOOMBERG HELP DESK : To assist you better, could you send me a screenshot of the issue you are currently facing? You may do so by typing GRIB <GO> into your Bloomberg command bar from the same panel. Drag the "Panning Icon" (Diamond like icon) to the chat area and click the "Send" button.
+23:21:06 VICTOR LI : Wait a moment
+23:22:31 BLOOMBERG HELP DESK : Sure thing
+23:22:58 VICTOR LI : I find it by typing secf cds
+23:23:11 shared BloombergGRIB_2022110312184.gif 58 KB Show Image
+23:23:26 VICTOR LI : But the tickers it gives are not correct
+23:23:55 VICTOR LI : You can see the CDS tickers are NOT the actual tickers
+23:24:39 BLOOMBERG HELP DESK : Could I clarify what you mean by there are not the tickers? If you hover over their reference name you can right-click to load the ticker
+23:25:36 VICTOR LI : You can see the screenshot, in the CDS Ticker column, all are the same name "SRILAN", Not the ticker
+23:26:05 BLOOMBERG HELP DESK : Yes I see that on my end as well, to get their actual ticker you have to hover your mouse over the reference name and right-click to load the ticker
+23:27:35 VICTOR LI : Is there anyway to extract all tickers to Excel, rather than only view it by hovering the mouse on it
+23:29:55 BLOOMBERG HELP DESK : If you click on export at the top >> You can export it to excel
+23:30:03 BLOOMBERG HELP DESK : The ticker names will be in the formula itself
+23:30:54 VICTOR LI : No. It does not work. The exported excel file is the same as what we see on the screen
+23:31:43 BLOOMBERG HELP DESK : If you click on the column you can see the ticker in the formula
+23:32:40 shared BBG SNIP IMAGE.png 39 KB Hide Image
+23:33:31 VICTOR LI : IS THE FIRST PARAMETER IN THE formula the Ticker?
+23:33:37 VICTOR LI : Thank you
+23:33:40 BLOOMBERG HELP DESK : Yes that is correct
+23:34:53 VICTOR LI : Is there any way to extract the historical price of all these tickers from Jan 2022
+23:35:52 BLOOMBERG HELP DESK : =BDH("CY185145 Curncy","PX_LAST","20220101","")
+
+You can use this formula as an example
+23:36:14 VICTOR LI : It only extract the price for one ticker
+23:36:33 BLOOMBERG HELP DESK : Yes you have to input the tickers into the formula
+23:37:12 VICTOR LI : So I need to repeat the process as many times as the number of tickers
+23:37:28 BLOOMBERG HELP DESK : You can also cell reference the tickers
+23:37:49 VICTOR LI : Could you please show me how to do that
+23:38:02 BLOOMBERG HELP DESK : Do you have a column with the tickers?
+23:38:26 VICTOR LI : How could I extract the tickers in the formula
+23:38:48 VICTOR LI : Without copy and past
+23:40:33 BLOOMBERG HELP DESK : Please wait a moment while I check on this for you.
+23:40:42 VICTOR LI : Thank you!
+23:50:28 BLOOMBERG HELP DESK : I am still looking into this, appreciate your patience
+23:50:39 VICTOR LI : No worry. Take your time
+23:53:43 BLOOMBERG HELP DESK : to confirm you are referring to tickers like CY185145 ?
+23:54:26 VICTOR LI : Should be the whole thing of the first parameter in the quotation mark
+23:54:39 BLOOMBERG HELP DESK : Yes so CY185145  Curncy right?
+23:54:51 VICTOR LI : yes
+23:55:07 BLOOMBERG HELP DESK : Do you already have the list of tickers and are looking for the price now?
+23:56:07 VICTOR LI : I followed your instruction to export the SECF CDS results to excel
+23:56:48 VICTOR LI : The tickers are in the formula. So I am asking you help me to extract the tickers in the formula
+00:01:15 BLOOMBERG HELP DESK : Understood, still checking for you, please bear with me
+00:01:22 VICTOR LI : thanks
+00:13:40 BLOOMBERG HELP DESK : unfortunately we would need more time to check on this. can we kindly get back to you via email please?
+00:14:06 VICTOR LI : Sure. Please take your time and email me your solution.
+00:14:10 VICTOR LI : Thank you so much!
+00:14:11 BLOOMBERG HELP DESK : Sure thank you victor
+00:14:14 BLOOMBERG HELP DESK : No worries at all
