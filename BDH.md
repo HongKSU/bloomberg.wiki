@@ -7,7 +7,9 @@
 =BDP("SPCC5 Index","HISTORY_START_DT")
 =BDP("SPCC10 Index","HISTORY_START_DT")
 =BDP("SPCC10S Index","HISTORY_START_DT")
- 
+
+ BDP is for current data and BDH pulls historical data
+
  =BDP("SPETHCC Index","HISTORY_START_DT")
  =BDP("LXFW50 Index","px_last","2023") this would be the formula
 
