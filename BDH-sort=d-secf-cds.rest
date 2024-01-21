@@ -73,7 +73,11 @@ You can use this formula as an example
 
 
 =@BDH("LXFW50 Index", "PX_LAST", "01/01/23", "12/31/23","fx=usd","cols=2;rows=19")
+
 =@BDH("LXFW50 Index", "PX_LAST", "01/01/23", "12/31/23","fx=gbp","cols=2;rows=19")
+
 =@BDH("LIVX100 Index", "PX_LAST", "01/01/23", "12/31/23","fx=usd","cols=2;rows=12")
+
+
 =@BDH("LIVX100 Index", "PX_LAST", "01/01/23", "12/31/23","fx=GBP","cols=2;rows=12")
 
