@@ -9,7 +9,15 @@
 =BDP("SPCC10S Index","HISTORY_START_DT")
  
  =BDP("SPETHCC Index","HISTORY_START_DT")
- 
+ =BDP("LXFW50 Index","px_last","2023") this would be the formula
+
+    Index, priceType, start data, ending date, fx=gbp is the currency
+
+=BDH("LXFW50 Index", "PX_LAST", "01/01/23", "01/31/23","fx=gbp")
+
+=BDP("LXFW50 Index","px_last","2023") this would be the formula
+
+=BDH("LXFW50 Index", "PX_LAST", "01/01/23", "01/31/23","fx=gbp") 
 
 
 
