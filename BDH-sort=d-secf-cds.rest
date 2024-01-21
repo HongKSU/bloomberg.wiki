@@ -70,3 +70,10 @@ You can use this formula as an example
 00:14:10 VICTOR LI : Thank you so much!
 00:14:11 BLOOMBERG HELP DESK : Sure thank you victor
 00:14:14 BLOOMBERG HELP DESK : No worries at all
+
+
+=@BDH("LXFW50 Index", "PX_LAST", "01/01/23", "12/31/23","fx=usd","cols=2;rows=19")
+=@BDH("LXFW50 Index", "PX_LAST", "01/01/23", "12/31/23","fx=gbp","cols=2;rows=19")
+=@BDH("LIVX100 Index", "PX_LAST", "01/01/23", "12/31/23","fx=usd","cols=2;rows=12")
+=@BDH("LIVX100 Index", "PX_LAST", "01/01/23", "12/31/23","fx=GBP","cols=2;rows=12")
+
